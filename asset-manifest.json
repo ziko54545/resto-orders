@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/resto-orders/static/css/main.e6c13ad2.css",
+    "main.js": "/resto-orders/static/js/main.9bcdb74b.js",
+    "static/js/453.18d1fad8.chunk.js": "/resto-orders/static/js/453.18d1fad8.chunk.js",
+    "index.html": "/resto-orders/index.html",
+    "main.e6c13ad2.css.map": "/resto-orders/static/css/main.e6c13ad2.css.map",
+    "main.9bcdb74b.js.map": "/resto-orders/static/js/main.9bcdb74b.js.map",
+    "453.18d1fad8.chunk.js.map": "/resto-orders/static/js/453.18d1fad8.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.9bcdb74b.js"
+  ]
+}
